@@ -1,0 +1,29 @@
+﻿MOROCCAN LEGAL AI - PROJECT SCHEMA
+==================================
+
+MAIN PROJECT STRUCTURE
+
+[.venv]
+    └── Include
+    └── Lib
+    └── Scripts
+
+[input_pdfs]
+
+[output]
+    └── مدونة-التجارة
+
+[scripts]
+    ├── audit_articles.py
+    ├── check_extraction.py
+    ├── classify_articles.py
+    ├── debug_pdf_pages.py
+    ├── extract_articles.py
+    ├── extract_pdf.py
+    ├── find_articles.py
+    ├── inspect_footnote_layout.py
+    ├── pair_footnotes.py
+    ├── pair_footnotes_v2.py
+    ├── test_qalam.py
+    ├── validate_classification.py
+
